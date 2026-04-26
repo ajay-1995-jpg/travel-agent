@@ -1,0 +1,24 @@
+# Core dependencies for LangChain and LangGraph
+langchain
+langchain-openai
+langgraph
+langchain-community
+
+# LLM providers
+openai
+
+# Data validation and serialization
+pydantic
+pydantic-core
+
+# Environment configuration
+python-dotenv
+
+# Development and utilities
+typing-extensions
+
+# Optional: For async support
+aiohttp
+
+# Optional: For structured outputs
+jsonschema
